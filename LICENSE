@@ -1,3 +1,7 @@
 Lexifina's own contributions (arrangement, commit messages, documentation) are dedicated to the public domain under CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
 
 The decisions are official texts published in the Journal officiel de la République du Sénégal (www.jo.gouv.sn, read from Internet Archive captures); the site read "© Copyrights Gouvernement du Sénégal" and stated no licence. They are reproduced as official texts with that attribution; their copyright status is not confirmed here. Changes: one paragraph per line, spacing and encodings normalised.
+
+ARCOP decisions (arcop-crd/): official decisions of the Comité de règlement des différends of the Autorité de régulation de la commande publique, copied from the PDFs on https://arcop.sn; the site reads "Copyright - ARCOP 2023" and states no licence. Reproduced unaltered (text layer, spacing normalised) as official texts with that attribution; copyright status not confirmed here.
+
+Cour suprême and Cour d'appel de Ziguinchor arrêts (cour-supreme/, cour-appel-ziguinchor/): secondary copies from Vie Publique Sénégal (https://www.vie-publique.sn), a civic publisher that states no licence for its document library (read 2026-11-26). Official judicial texts; each commit names the page and PDF it came from.
