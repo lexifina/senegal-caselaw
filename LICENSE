@@ -5,3 +5,5 @@ The decisions are official texts published in the Journal officiel de la Républ
 ARCOP decisions (arcop-crd/): official decisions of the Comité de règlement des différends of the Autorité de régulation de la commande publique, copied from the PDFs on https://arcop.sn; the site reads "Copyright - ARCOP 2023" and states no licence. Reproduced unaltered (text layer, spacing normalised) as official texts with that attribution; copyright status not confirmed here.
 
 Cour suprême and Cour d'appel de Ziguinchor arrêts (cour-supreme/, cour-appel-ziguinchor/): secondary copies from Vie Publique Sénégal (https://www.vie-publique.sn), a civic publisher that states no licence for its document library (read 2026-11-26). Official judicial texts; each commit names the page and PDF it came from.
+
+The source's terms: "© Gouvernement du Sénégal", no licence. Lexifina publishes this repository for free, non-commercial public access; anyone reusing the decision texts must do so within those terms.
